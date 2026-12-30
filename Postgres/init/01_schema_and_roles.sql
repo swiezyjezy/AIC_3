@@ -33,10 +33,10 @@ CREATE TABLE IF NOT EXISTS ai_curated.housing_training (
 DO $$
 BEGIN
     IF NOT EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'analyst_role') THEN
-        CREATE ROLE analyst_role LOGIN PASSWORD 'ZmienHasloAnalityka!';
+        CREATE ROLE analyst_role LOGIN PASSWORD 'Analyst_pswd';
     END IF;
     IF NOT EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'trainer_role') THEN
-        CREATE ROLE trainer_role LOGIN PASSWORD 'ZmienHasloTreningu!';
+        CREATE ROLE trainer_role LOGIN PASSWORD 'Trainer_pswd';
     END IF;
 END$$;
 
