@@ -3,3 +3,6 @@
 models/*
 !models/.gitkeep
 __pycache__
+tests/pg_tests_output.txt
+tests/access_test_results.csv
+tests/cosmos_t05_t10_output.txt

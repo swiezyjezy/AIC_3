@@ -1,10 +1,14 @@
 import os
 from datetime import datetime, timezone
 from pathlib import Path
+from dotenv import load_dotenv
 import psycopg2
 
-DSN_ANALYST = os.environ["PG_DSN_ANALYST"]
-DSN_TRAINER = os.environ["PG_DSN_TRAINER"]
+
+load_dotenv()
+    
+DSN_ANALYST = os.getenv("PG_DSN_ANALYST")
+DSN_TRAINER = os.getenv("PG_DSN_TRAINER")
 
 RAW_TABLE = os.getenv("PG_RAW_TABLE", "ai_raw.housing_raw")
 TRAIN_TABLE = os.getenv("PG_TRAIN_TABLE", "ai_curated.housing_training")
